@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w17-team-7_project1_data_preparation.sas",
+  "source_blob_sha": "e540f4449b1605a14a5c1916afe918b14937f18c",
+  "source_commit": "f390c14cc4f6e47098f0bd689da8407e5640a384",
+  "notes": "Builds the team's SHOT_analytic_file from the NBA Shot Logs (Kaggle dansbecker/nba-shot-logs) dataset: a DATA step reading inline DATALINES, PROC SORT NODUPKEY dedup check on GAME_ID+SHOT_NUMBER, and a RETAIN/KEEP DATA step. Original script fetches shot_logs.csv over HTTP via PROC HTTP from a GitHub raw URL; this bundle substitutes a small inline, pipe-delimited DATALINES block holding a 28-row real excerpt (7 players x 4 shots, sampled directly from the repo's own shot_logs.csv) so the run needs no network fetch and no uploaded data file -- the shipped runner sends only script text. Added a closing PROC PRINT/PROC MEANS to surface observable output; dedup logic correctly finds 13 duplicate GAME_ID+SHOT_NUMBER pairs across different players in the sample, exercising the same PROC SORT NODUPKEY path as the original."
+}

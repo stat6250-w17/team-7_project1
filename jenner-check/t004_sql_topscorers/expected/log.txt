@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SHOT_raw
+
+NOTE: Processing inline DATALINES (28 lines)
+
+NOTE: Read 28 rows from DATALINES.
+NOTE: Wrote SHOT_raw (28 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SHOT_raw
+
+NOTE: 13 duplicate observations were output to DUPOUT dataset.
+NOTE: 13 duplicate observations were deleted.
+NOTE: Read 28 rows from SHOT_raw.
+NOTE: Wrote _null_ (15 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA SHOT_analytic_file
+
+
+NOTE: Read 28 rows from SHOT_raw.
+NOTE: Wrote SHOT_analytic_file (28 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1: Which player takes the most dribbles before        making a shot?.
+NOTE: Option TITLE2 changed to Rationale: would like to see which player holds the ball longest        and makes successful shots..
+NOTE: Option FOOTNOTE1 changed to I used proc sql in SAS to select playername and average of        dribbles sorted in descending.
+NOTE: Option FOOTNOTE2 changed to The first observation in the result gives the top player for        highest average dribbles.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Research Question 2: Who are the top three leading scorers in NBA?.
+NOTE: Option TITLE2 changed to Rationale: Wanted to see who are the top scorers in NBA making        them the most valuable players..
+NOTE: Option FOOTNOTE1 changed to PROC SQL was used to sort the players with highest sum of points.
+NOTE: Option FOOTNOTE2 changed to The top three observations will give the top players..
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Research Question 3:  Which player shoots successful baskets from        the farthest distance?.
+NOTE: Option TITLE2 changed to Rationale: Wanted to analyze which player has best average for the        farthest distance shots..
+NOTE: Option FOOTNOTE1 changed to Players were sorted in descending order by their averages of          shot_distance.
+NOTE: Option FOOTNOTE2 changed to None of the famous players made the list so I am thinking this            may not be a very interesting metric for this game.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

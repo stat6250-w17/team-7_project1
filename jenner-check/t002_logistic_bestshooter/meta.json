@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logistic_bestshooter",
+  "source_file": "STAT6250-01_w17-team-7_project1_data_analysis_by_EB.sas",
+  "source_blob_sha": "8dc735d7c2ee23d2cb51336cafcc7cd3398aac50",
+  "source_commit": "f390c14cc4f6e47098f0bd689da8407e5640a384",
+  "notes": "Exercises PROC LOGISTIC (FGM on SHOT_CLOCK/DRIBBLES/TOUCH_TIME/SHOT_DIST/CLOSE_DEF_DIST), plus the best-shooter and best-defender PROC MEANS/PROC SORT/PROC PRINT blocks. Original file %includes the sibling data-preparation script (which itself PROC HTTP-fetches shot_logs.csv); this bundle inlines the same RETAIN/KEEP DATA step against a small inline DATALINES block (28-row real sample) so it's self-contained -- the shipped runner sends only script text, never uploaded data files. The obs/shot-count filter thresholds (99 shots, >7.5ft; >99 defends) are scaled down to fit the 28-row sample (>3 shots, >1 defend) -- noted in the footnote text -- since the original thresholds would filter out every row. Logistic model converges cleanly on the sample and produces the same table structure (parameter estimates, odds ratios) as the original."
+}

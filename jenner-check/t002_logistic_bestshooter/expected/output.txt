@@ -1,0 +1,96 @@
+                      Research Question: What factors significantly correlate with making a shot?
+Rationale: Want to understand what are biggest factors in a good shot. These are factors that shooters should ensure they have when attempting a shot.
+
+              The LOGISTIC Procedure              
+                Model Information                 
+
+Data Set                   WORK.SHOT_ANALYTIC_FILE
+Response Variable          FGM                    
+Number of Response Levels  2                      
+Model                      binary logit           
+Optimization Technique     Fisher's scoring       
+
+Number of Observations Read        28
+Number of Observations Used        28
+
+            Response Profile            
+     Probability modeled is FGM='1'     
+
+Ordered Value  FGM       Total Frequency
+-------------  --------  ---------------
+            1  0                      17
+            2  1                      11
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                38.499                    32.079
+SC                 39.794                    39.854
+-2 Log L           36.499                    20.079
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     16.4193         5      0.0057
+Score                 8.9650         5      0.1105
+Wald                  4.5516         5      0.4730
+
+                   Analysis of Maximum Likelihood Estimates                    
+
+Parameter             DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------  --------  --------  --------------  ---------------  ----------
+Intercept              1    7.2849          4.5728           2.5380      0.1111
+SHOT_CLOCK             1    0.2131          0.1395           2.3312      0.1268
+DRIBBLES               1   -0.0118          1.4916           0.0001      0.9937
+TOUCH_TIME             1   -2.7379          2.3523           1.3547      0.2445
+SHOT_DIST              1   -0.3639          0.1827           3.9678      0.0464
+CLOSE_DEF_DIST         1   -0.1239          0.3064           0.1636      0.6859
+
+                   Odds Ratio Estimates                   
+
+                                95% Wald Confidence Limits
+Effect          Point Estimate                            
+--------------  --------------  ------------  ------------
+SHOT_CLOCK               1.237         0.941         1.627
+DRIBBLES                 0.988         0.053        18.386
+TOUCH_TIME               0.065        <0.001         6.505
+SHOT_DIST                0.695         0.486         0.994
+CLOSE_DEF_DIST           0.883         0.485         1.611
+
+
+A logit regression is used with the descending option to model made shots (1).
+All of the independent variables are significant and we can learn from their coefficient whether they are positively or negatively correlated.
+Example: For every one unit increase in SHOT_CLOCK, the log odds of making the shot increases by 0.0154.
+                                 Research Question: Who is the best shooter in the NBA?
+       Rationale: Want to see who deserves the most praise and recognition in terms of their shooting percentage.
+
+
+ PLAYER_NAME  fg_perc  shot_dist_avg  num_shots
+------------  -------  -------------  ---------
+al jefferson     0.75            9.4          4
+
+... more observations (showing 1)
+
+
+The shooter with best field goal percentage is displayed. His average shot distance and number of shots is also shown.
+A shooter typically takes most of his shots from outside the key and does not get many dunks or lobs.
+A filter is used to select players with more than 3 shot attempts in this sample. In the full dataset the team used a 99-shot, 7.5-foot filter -- scaled down here to fit a 28-row sample.
+                                Research Question: Who is the best defender in the NBA?
+Rationale: Want to see who deserves the most praise and recognition based on their ability to make oppenents miss shots.
+
+
+CLOSEST_DEFENDER  fg_perc_def  num_defends
+----------------  -----------  -----------
+Barton, Will                0            2
+
+... more observations (showing 1)
+
+
+The defender with the lowest field goal percentage for oppenents is displayed. His number of defensive plays is shown as well.
+In the full dataset the team filtered on more than 99 defended shots; scaled down to 1 here to fit a 28-row sample.

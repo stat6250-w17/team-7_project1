@@ -1,0 +1,54 @@
+                       Research question: what is the average time between shots for each player?
+Rationale: It is desired to see what is the average time between shots for each player, that is the time between any consecutive shots for each player.
+
+
+PLAYER_NAME  _TYPE_  _FREQ_  _STAT_     SHOT_CLOCK
+-----------  ------  ------  ------  -------------
+                  0      28  MAX              23.8
+                  0      28  MEAN    11.4814814815
+                  0      28  MIN               0.6
+                  0      28  N                  27
+                  0      28  STD      6.7482212492
+
+... 35 more observations (showing 5 of 40)
+
+
+Calculate the mean for all the GAME_CLOCK
+The end result is calculated based on the sample dataset in this bundle.
+The avg_t can be compared to any single GAME_CLOCK data point separately.
+                          Research question: what is the average points type for each player?
+           Rationale: It is desired to review performance of each player based on their points type per game
+
+
+PLAYER_NAME  _TYPE_  _FREQ_  _STAT_      PTS_TYPE
+-----------  ------  ------  ------  ------------
+                  0      28  MAX                3
+                  0      28  MEAN    2.2142857143
+                  0      28  MIN                2
+                  0      28  N                 28
+                  0      28  STD      0.417855447
+
+... 35 more observations (showing 5 of 40)
+
+
+Calculate the mean for PTS_TYPE data.
+Total number of shots for each player is displayed.
+Result can be compared amongst all players.
+                       Research question: what is the average shot dribbles per player, per game?
+            Rationale: It is desired to calculate the average dribbles before any shot per player, per game.
+
+
+PLAYER_NAME  _TYPE_  _FREQ_  _STAT_      DRIBBLES
+-----------  ------  ------  ------  ------------
+                  0      28  MAX                9
+                  0      28  MEAN    1.3214285714
+                  0      28  MIN                0
+                  0      28  N                 28
+                  0      28  STD     1.9636242272
+
+... 35 more observations (showing 5 of 40)
+
+
+Calculate the mean for DRIBBLES.
+Average of dribbles for each player is displayed.
+Result can be compared amongst all players.

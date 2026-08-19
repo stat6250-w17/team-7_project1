@@ -1,0 +1,45 @@
+                 Research Question 1: Which player takes the most dribbles before        making a shot?
+          Rationale: would like to see which player holds the ball longest        and makes successful shots.
+
+PLAYER_NAME       avg_db
+----------------  ------
+brian roberts          2
+kemba walker         1.5
+bismack biyombo        1
+al jefferson           0
+cody zeller            0
+gary neal              0
+gerald henderson       0
+
+I used proc sql in SAS to select playername and average of        dribbles sorted in descending
+The first observation in the result gives the top player for        highest average dribbles
+                           Research Question 2: Who are the top three leading scorers in NBA?
+         Rationale: Wanted to see who are the top scorers in NBA making        them the most valuable players.
+
+PLAYER_NAME       points
+----------------  ------
+al jefferson           6
+kemba walker           5
+bismack biyombo        4
+brian roberts          2
+cody zeller            2
+gary neal              2
+gerald henderson       2
+
+PROC SQL was used to sort the players with highest sum of points
+The top three observations will give the top players.
+            Research Question 3:  Which player shoots successful baskets from        the farthest distance?
+           Rationale: Wanted to analyze which player has best average for the        farthest distance shots.
+
+PLAYER_NAME       avg_shot_dist
+----------------  -------------
+gary neal                  20.3
+gerald henderson           16.3
+kemba walker               13.7
+al jefferson       9.6333333333
+brian roberts               7.7
+cody zeller                 4.1
+bismack biyombo            2.95
+
+Players were sorted in descending order by their averages of          shot_distance
+None of the famous players made the list so I am thinking this            may not be a very interesting metric for this game

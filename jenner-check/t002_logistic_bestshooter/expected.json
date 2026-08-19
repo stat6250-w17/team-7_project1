@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T02:58:00Z",
+  "_captured_run_id": "r_e91af65de44647c2a022554b1bb539a9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote SHOT_raw (28 rows, 21 columns).",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json",
+    "NOTE: Output dataset SHOT_fg_perc_by_player has 8 observations and 6 variables.",
+    "NOTE: Output dataset SHOT_fg_perc_by_def_player has 18 observations and 5 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
