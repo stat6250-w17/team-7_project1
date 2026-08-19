@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sql_topscorers",
+  "source_file": "STAT6250-01_w17-team-7_project1_data_analysis_by_YM.sas",
+  "source_blob_sha": "3916bb3e8c203080b6610ca94f9d056e0fbb7746",
+  "source_commit": "f390c14cc4f6e47098f0bd689da8407e5640a384",
+  "notes": "Exercises three PROC SQL blocks (SELECT ... GROUP BY player_name ORDER BY ... DESC) against WHERE shot_result='made': average dribbles per player, summed points per player, and average shot distance per player. Original file %includes the sibling data-preparation script; this bundle inlines the same RETAIN/KEEP DATA step against a small inline DATALINES block (28-row real sample) so it's self-contained -- the shipped runner sends only script text, never uploaded data files. All three PROC SQL blocks are byte-for-byte unchanged from the original analysis file and return sensible per-player aggregates across the sample's 7 players."
+}

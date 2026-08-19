@@ -1,0 +1,42 @@
+
+SHOT_CLOCK  DRIBBLES  TOUCH_TIME  SHOT_DIST  PTS  SHOT_RESULT   CLOSEST_DEFENDER  CLOSE_DEF_DIST  FGM       PLAYER_NAME  GAME_CLOCK  PTS_TYPE
+----------  --------  ----------  ---------  ---  -----------  -----------------  --------------  ---  ----------------  ----------  --------
+      10.8         2         1.9        7.7    2  made         Anderson, Alan                1.3    1  brian roberts     1:09               2
+       3.4         0         0.8       28.2    0  missed       Bogdanovic, Bojan             6.1    0  brian roberts     0:14               3
+         .         3         2.7       10.1    0  missed       Bogdanovic, Bojan             0.9    0  brian roberts     0:00               2
+      10.3         2         1.9       17.2    0  missed       Brown, Markel                 3.4    0  brian roberts     11:47              2
+      22.8         0           0        2.7    2  made         Young, Thaddeus               4.3    1  bismack biyombo   2:52               2
+       9.9         1         1.9        8.4    0  missed       Lin, Jeremy                     2    0  bismack biyombo   8:24               2
+         4         0           1       17.3    0  missed       Dedmon, Dewayne               6.2    0  bismack biyombo   1:42               2
+       8.2         2           3        3.2    2  made         Harkless, Maurice             1.4    1  bismack biyombo   11:28              2
+      10.9         1         2.2        8.7    0  missed       Plumlee, Mason                1.7    0  al jefferson      11:27              2
+      14.3         0           1       15.6    2  made         Anderson, Alan                4.2    1  al jefferson      10:51              2
+       9.7         0         0.7        8.4    2  made         Lopez, Brook                  5.3    1  al jefferson      8:06               2
+      10.6         0         0.8        4.9    2  made         Johnson, Joe                  6.4    1  al jefferson      7:03               2
+      12.5         0         0.9       21.9    0  missed       Young, Thaddeus              10.3    0  cody zeller       10:51              2
+       4.8         1         1.4       12.3    0  missed       Young, Thaddeus               1.6    0  cody zeller       9:56               2
+      23.4         0         0.5        4.1    2  made         Jack, Jarrett                 2.6    1  cody zeller       9:53               2
+      23.8         1         7.1        1.3    0  missed       Young, Thaddeus               1.9    0  cody zeller       2:53               2
+      15.4         0         0.8       20.3    2  made         Nelson, Jameer                2.8    1  gary neal         1:24               2
+      20.2         1         1.4       26.3    0  missed       Nelson, Jameer                3.4    0  gary neal         0:27               3
+       0.7         4         4.8       24.9    0  missed       Barton, Will                  3.2    0  gary neal         0:02               3
+        10         0           1       20.3    0  missed       Barton, Will                  2.2    0  gary neal         8:50               2
+       8.8         2           2       15.4    0  missed       Williams, Deron               2.7    0  gerald henderson  9:33               2
+       5.9         0         0.7         20    0  missed       Anderson, Alan                1.8    0  gerald henderson  2:31               3
+         8         0         0.8       16.3    2  made         Williams, Deron               5.7    1  gerald henderson  2:27               2
+       0.6         1         1.8       15.9    0  missed       Bogdanovic, Bojan             0.7    0  gerald henderson  1:24               2
+       5.8         3         3.2        3.5    2  made         Love, Kevin                   0.3    1  kemba walker      10:38              2
+      17.5         0         0.9       23.9    3  made         Irving, Kyrie                 4.9    1  kemba walker      10:08              3
+      16.4         9         7.8       25.2    0  missed       Irving, Kyrie                 3.2    0  kemba walker      8:54               3
+      21.3         4         3.9        1.9    0  missed       Smith, J.R.                   3.5    0  kemba walker      7:34               2
+
+                                                  The MEANS Procedure
+
+ Variable          N           Mean
+ ----------------------------------
+ SHOT_CLOCK       27     11.4814815
+ DRIBBLES         28      1.3214286
+ TOUCH_TIME       28      2.0321429
+ SHOT_DIST        28     13.7821429
+ ----------------------------------
+

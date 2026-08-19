@@ -1,0 +1,65 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SHOT_raw
+
+NOTE: Processing inline DATALINES (28 lines)
+
+NOTE: Read 28 rows from DATALINES.
+NOTE: Wrote SHOT_raw (28 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SHOT_raw
+
+NOTE: 13 duplicate observations were output to DUPOUT dataset.
+NOTE: 13 duplicate observations were deleted.
+NOTE: Read 28 rows from SHOT_raw.
+NOTE: Wrote _null_ (15 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA SHOT_analytic_file
+
+
+NOTE: Read 28 rows from SHOT_raw.
+NOTE: Wrote SHOT_analytic_file (28 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What factors significantly correlate with making a shot?.
+NOTE: Option TITLE2 changed to Rationale: Want to understand what are biggest factors in a good shot. These are factors that shooters should ensure they have when attempting a shot..
+NOTE: Option FOOTNOTE1 changed to A logit regression is used with the descending option to model made shots (1)..
+NOTE: Option FOOTNOTE2 changed to All of the independent variables are significant and we can learn from their coefficient whether they are positively or negatively correlated..
+NOTE: Option FOOTNOTE3 changed to Example: For every one unit increase in SHOT_CLOCK, the log odds of making the shot increases by 0.0154..
+NOTE: PROC LOGISTIC data=SHOT_analytic_file
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: Option TITLE changed to Research Question: Who is the best shooter in the NBA?.
+NOTE: Option TITLE2 changed to Rationale: Want to see who deserves the most praise and recognition in terms of their shooting percentage..
+NOTE: Option FOOTNOTE1 changed to The shooter with best field goal percentage is displayed. His average shot distance and number of shots is also shown..
+NOTE: Option FOOTNOTE2 changed to A shooter typically takes most of his shots from outside the key and does not get many dunks or lobs..
+NOTE: Option FOOTNOTE3 changed to A filter is used to select players with more than 3 shot attempts in this sample. In the full dataset the team used a 99-shot, 7.5-foot filter -- scaled down here to fit a 28-row sample..
+NOTE: PROC MEANS
+NOTE: Output dataset SHOT_fg_perc_by_player has 8 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=SHOT_fg_perc_by_player
+
+NOTE: Read 8 rows from SHOT_fg_perc_by_player.
+NOTE: Wrote SHOT_fg_perc_by_player (8 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=SHOT_fg_perc_by_player
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Who is the best defender in the NBA?.
+NOTE: Option TITLE2 changed to Rationale: Want to see who deserves the most praise and recognition based on their ability to make oppenents miss shots..
+NOTE: Option FOOTNOTE1 changed to The defender with the lowest field goal percentage for oppenents is displayed. His number of defensive plays is shown as well..
+NOTE: Option FOOTNOTE2 changed to In the full dataset the team filtered on more than 99 defended shots; scaled down to 1 here to fit a 28-row sample..
+NOTE: PROC MEANS
+NOTE: Output dataset SHOT_fg_perc_by_def_player has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=SHOT_fg_perc_by_def_player
+
+NOTE: Read 18 rows from SHOT_fg_perc_by_def_player.
+NOTE: Wrote SHOT_fg_perc_by_def_player (18 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=SHOT_fg_perc_by_def_player
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables

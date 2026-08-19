@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T02:58:00Z",
+  "_captured_run_id": "r_11321c94253e42b3b4acbd921012ded0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote SHOT_raw (28 rows, 21 columns).",
+    "NOTE: Wrote SHOT_analytic_file (28 rows, 12 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

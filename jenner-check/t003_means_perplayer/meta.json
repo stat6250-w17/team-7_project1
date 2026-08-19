@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_means_perplayer",
+  "source_file": "STAT6250-01_w17-team-7_project1_data_analysis_by_MS.sas",
+  "source_blob_sha": "58ed8093b6aac4f8e21d8918d2a0040916c82b68",
+  "source_commit": "f390c14cc4f6e47098f0bd689da8407e5640a384",
+  "notes": "Exercises three PROC MEANS (CLASS player_name) blocks -- average SHOT_CLOCK, PTS_TYPE, and DRIBBLES per player -- each followed by PROC PRINT(obs=5). Original file %includes the sibling data-preparation script; this bundle inlines the same RETAIN/KEEP DATA step against a small inline DATALINES block (28-row real sample) so it's self-contained -- the shipped runner sends only script text, never uploaded data files. All three PROC MEANS blocks are byte-for-byte unchanged from the original analysis file."
+}

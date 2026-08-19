@@ -1,0 +1,58 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SHOT_raw
+
+NOTE: Processing inline DATALINES (28 lines)
+
+NOTE: Read 28 rows from DATALINES.
+NOTE: Wrote SHOT_raw (28 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SHOT_raw
+
+NOTE: 13 duplicate observations were output to DUPOUT dataset.
+NOTE: 13 duplicate observations were deleted.
+NOTE: Read 28 rows from SHOT_raw.
+NOTE: Wrote _null_ (15 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA SHOT_analytic_file
+
+
+NOTE: Read 28 rows from SHOT_raw.
+NOTE: Wrote SHOT_analytic_file (28 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research question: what is the average time between shots for each player?.
+NOTE: Option TITLE2 changed to Rationale: It is desired to see what is the average time between shots for each player, that is the time between any consecutive shots for each player..
+NOTE: Option FOOTNOTE1 changed to Calculate the mean for all the GAME_CLOCK.
+NOTE: Option FOOTNOTE2 changed to The end result is calculated based on the sample dataset in this bundle..
+NOTE: Option FOOTNOTE3 changed to The avg_t can be compared to any single GAME_CLOCK data point separately..
+NOTE: PROC MEANS
+NOTE: Output dataset avg_t_bwn_shots_for_each_player has 40 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=avg_t_bwn_shots_for_each_player
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: Option TITLE changed to Research question: what is the average points type for each player?.
+NOTE: Option TITLE2 changed to Rationale: It is desired to review performance of each player based on their points type per game.
+NOTE: Option FOOTNOTE1 changed to Calculate the mean for PTS_TYPE data..
+NOTE: Option FOOTNOTE2 changed to Total number of shots for each player is displayed..
+NOTE: Option FOOTNOTE3 changed to Result can be compared amongst all players..
+NOTE: PROC MEANS
+NOTE: Output dataset sum_of_points_of_each_player has 40 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=sum_of_points_of_each_player
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: Option TITLE changed to Research question: what is the average shot dribbles per player, per game?.
+NOTE: Option TITLE2 changed to Rationale: It is desired to calculate the average dribbles before any shot per player, per game..
+NOTE: Option FOOTNOTE1 changed to Calculate the mean for DRIBBLES..
+NOTE: Option FOOTNOTE2 changed to Average of dribbles for each player is displayed..
+NOTE: Option FOOTNOTE3 changed to Result can be compared amongst all players..
+NOTE: PROC MEANS
+NOTE: Output dataset avg_of_dribbles_for_each_player has 40 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=avg_of_dribbles_for_each_player
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
